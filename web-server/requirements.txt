@@ -11,7 +11,7 @@ email_validator==2.2.0
 fastapi==0.115.14
 fastapi-cli==0.0.7
 ffmpy==0.6.0
-filelock==3.18.0
+filelock==3.20.1
 flatbuffers==25.2.10
 fsspec==2025.5.1
 gast==0.6.0
