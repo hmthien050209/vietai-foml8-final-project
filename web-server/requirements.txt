@@ -31,7 +31,7 @@ idna==3.10
 imbalanced-learn==0.13.0
 Jinja2==3.1.6
 joblib==1.5.1
-keras==3.10.0
+keras==3.13.2
 libclang==18.1.1
 Markdown==3.8.2
 markdown-it-py==3.0.0
